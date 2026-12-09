@@ -1,0 +1,4 @@
+portfolio,sqqq_weight_pct,estimated_annual_return_pct,meets_20pct_estimated_target,backtest_return_pct,annualized_volatility_pct,max_drawdown_pct,ending_value
+Original,0,19.99999761,TRUE,6.65521648,10.48313636,-7.110937593,1066552.165
+SQQQ allowed,5.02E-10,20,TRUE,6.655222054,10.48314288,-7.110939584,1066552.221
+Fixed 5% SQQQ,5,15.86378423,FALSE,3.931557572,8.209514456,-5.477084305,1039315.576
