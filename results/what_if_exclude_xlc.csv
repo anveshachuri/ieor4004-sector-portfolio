@@ -1,0 +1,3 @@
+scenario,etfs_at_20pct_each,max_estimated_annual_return_pct,annual_return_target_pct,target_feasibility
+All ETFs,"XLC, XLK, XLF, XLU, XLI",21.357651,20,feasible
+Without XLC,"XLK, XLF, XLU, XLI, XLY",19.445577,20,infeasible
